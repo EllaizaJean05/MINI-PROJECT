@@ -1,0 +1,177 @@
+.top-header {
+  width: 100%;
+  height: 90px;  
+  background: #0b1a33;  
+  display: flex;
+  align-items: center;
+  padding: 0 30px;  
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  border-bottom: 2px solid #1e2a4a;
+}
+
+.logo-area {
+  display: flex;
+  align-items: center;
+  gap: 15px;   
+}
+
+.logo-area img {
+  height: 60px;   
+  width: 60px;    
+  border-radius: 10px;
+}
+
+.logo-area h2 {
+  color: #ffffff;
+  font-size: 28px;  
+  letter-spacing: 1.5px;
+  font-weight: 600;
+}
+
+main {
+  margin-top: 90px;
+}
+    
+
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background-color: #0f172a;
+    color: #f1f5f9;
+    display: flex;
+}
+
+.sidebar {
+    width: 220px;
+    background: #1e293b;
+    height: 100vh;
+    padding: 1.5rem;
+    box-shadow: 2px 0 8px rgba(0, 0, 0, 0.3);
+}
+
+.sidebar h2 {
+    color: #a78bfa;
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.sidebar nav a {
+    display: block;
+    color: #94a3b8;
+    padding: 0.8rem 1rem;
+    text-decoration: none;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.sidebar nav a.active,
+.sidebar nav a:hover {
+    background-color: #5c4b99;
+    color: white;
+}
+
+.dashboard {
+    flex: 1;
+    padding: 2rem;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 1.8rem;
+    color: #cbd5e1;
+}
+
+header p {
+    margin-bottom: 2rem;
+    color: #94a3b8;
+}
+
+.cards {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 2rem;
+    font-style: italic;
+}
+
+.card {
+    background: #1e293b;
+    border-radius: 12px;
+    overflow: hidden;
+    flex: 1;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+}
+
+.card h3 {
+    padding: 1rem;
+    color: #f8fafc;
+}
+
+
+
+.map-chart {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+.map-container,
+.chart-container {
+    background: #1e293b;
+    border-radius: 12px;
+    padding: 1rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+#map {
+    height: 500px;
+    border-radius: 10px;
+}
+
+
+@media (max-width: 300px) {
+    .map-chart {
+        grid-template-columns: 1fr;
+    }
+
+    .cards {
+        flex-direction: column;
+    }
+    
+
+    .leaflet-popup-content img {
+        width: 100%;
+        height: auto;
+        border-radius: 8px;
+        object-fit: cover;
+        display: block;
+    }
+    
+    
+    .leaflet-popup-content {
+        width: 100%;
+        height: auto;
+
+
+    }
+    
+   
+
+    
+
+
+
+}
